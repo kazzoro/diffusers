@@ -1,0 +1,101 @@
+{
+  "chocolateMarshmallow": {
+    "name": "Chocolate Marshmallow",
+    "price": "$12.99",
+    "description": "Decadent chocolate dessert topped with fluffy marshmallows and a rich chocolate sauce.",
+    "ingredients": ["Dark chocolate", "Marshmallows", "Cocoa powder", "Heavy cream", "Vanilla extract"],
+    "image": "chocolate-marshmallow.svg",
+    "model": "assets/chocolateMarshmallow.glb",
+    "slug": "chocolateMarshmallow"
+  },
+  "nigiri": {
+    "name": "Nigiri Sushi",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/nigiri.glb",
+    "slug": "nigiri"
+  },
+   "diffuserMedium": {
+    "name": "diffuserMedium",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/diffuserMedium.glb",
+    "slug": "diffuserMedium"
+  },
+  "homeScent2": {
+    "name": "homeScent2",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/homeScent2.glb",
+    "slug": "homeScent2"
+  },
+   "liftDiffuser2": {
+    "name": "liftDiffuser2",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/liftDiffuser2.glb",
+    "slug": "liftDiffuser2"
+  },
+   "standAloneMini2": {
+    "name": "standAloneMini2",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/standAloneMini2.glb",
+    "slug": "standAloneMini2"
+  },
+  "zenDiffuser2": {
+    "name": "zenDiffuser2",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/zenDiffuser2.glb",
+    "slug": "zenDiffuser2"
+  },
+    "freshDrive2": {
+    "name": "freshDrive2",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/freshDrive2.glb",
+    "slug": "freshDrive2"
+  },
+   "pluginDiffuser1": {
+    "name": "pluginDiffuser1",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/pluginDiffuser1.glb",
+    "slug": "pluginDiffuser1"
+  },
+  "ecoTulip": {
+    "name": "ecoTulip",
+    "price": "$18.50", 
+    "description": "Fresh sashimi-grade fish served over perfectly seasoned sushi rice.",
+    "ingredients": ["Sashimi-grade fish", "Sushi rice", "Rice vinegar", "Wasabi", "Pickled ginger"],
+    "image": "nigiri-sushi.svg",
+    "model": "assets/ecoTulip.glb",
+    "slug": "ecoTulip"
+  },
+  "pizza": {
+    "name": "Artisan Pizza",
+    "price": "$16.75",
+    "description": "Wood-fired pizza with fresh mozzarella, San Marzano tomatoes, and fresh basil.",
+    "ingredients": ["Pizza dough", "San Marzano tomatoes", "Fresh mozzarella", "Basil", "Olive oil", "Parmesan cheese"],
+    "image": "artisan-pizza.svg",
+    "model": "assets/pizza.glb",
+    "slug": "pizza"
+  }
+}
